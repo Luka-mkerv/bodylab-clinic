@@ -1,10 +1,12 @@
 "use client";
 
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import { useLanguage } from "@/hooks/useLanguage";
 import { hero, about } from "@/content/siteContent";
 import BodyLineSVG from "@/components/ui/BodyLineSVG";
+import { localePath } from "@/lib/seo";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 28 },
@@ -16,16 +18,21 @@ const fadeUp = {
 };
 
 export default function HeroSection() {
-  const { t } = useLanguage();
+  const { lang, t } = useLanguage();
 
   return (
     <section className="relative min-h-[90vh] md:min-h-[85vh] flex items-center overflow-hidden bg-brand-cream">
-      {/* Background image - right side */}
-      <div className="absolute inset-0 md:left-1/2 left-0 z-0">
-        <div className="absolute inset-0 bg-gradient-to-r from-brand-cream via-brand-cream/80 to-transparent z-10" />
-        <div
-          className="w-full h-full bg-cover bg-center"
-          style={{ backgroundImage: `url(${hero.image})` }}
+      {/* Image sized to viewport, not content height — so Ka text can't stretch it */}
+      <div className="pointer-events-none absolute top-0 right-0 z-0 h-[90vh] w-[55%] md:inset-y-0 md:left-1/2 md:h-auto md:w-auto">
+        <div className="absolute inset-0 z-10 bg-gradient-to-r from-brand-cream via-brand-cream/35 to-transparent md:via-brand-cream/80" />
+        <Image
+          src={hero.image}
+          alt={t(hero.imageAlt)}
+          fill
+          priority
+          quality={92}
+          sizes="(max-width: 768px) 100vw, 50vw"
+          className="object-cover object-[78%_center] md:object-center"
         />
       </div>
 
@@ -80,14 +87,14 @@ export default function HeroSection() {
             className="flex flex-wrap gap-3 mb-14 md:mb-16"
           >
             <a
-              href="#contact"
+              href={localePath(lang, "#contact")}
               className="inline-flex items-center gap-2 bg-brand-purple text-white text-sm font-semibold px-7 py-3.5 rounded-full hover:bg-brand-purple-light transition-all duration-300 hover:gap-3 tracking-wide"
             >
               {t(hero.cta.primary)}
               <ArrowRight size={15} />
             </a>
             <a
-              href="#services"
+              href={localePath(lang, "#services")}
               className="inline-flex items-center gap-2 border border-brand-purple/30 text-brand-purple text-sm font-semibold px-7 py-3.5 rounded-full hover:border-brand-purple hover:bg-brand-purple/5 transition-all duration-300 tracking-wide"
             >
               {t(hero.cta.secondary)}
@@ -120,7 +127,7 @@ export default function HeroSection() {
               custom={0.65}
               className="flex flex-wrap gap-8 md:gap-12"
             >
-              {about.stats.map((stat, idx) => (
+              {about.stats.map((stat) => (
                 <div key={stat.value} className="flex flex-col">
                   <div className="font-display text-3xl md:text-4xl font-light text-brand-purple mb-1">
                     {stat.value}

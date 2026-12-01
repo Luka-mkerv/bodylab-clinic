@@ -1,51 +1,84 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
+import Image from "next/image";
+import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import { Phone, MapPin, Menu, X, Instagram, Facebook } from "lucide-react";
 import { useLanguage } from "@/hooks/useLanguage";
-import { siteConfig, nav } from "@/content/siteContent";
+import { siteConfig, nav, type Language } from "@/content/siteContent";
+import { localePath } from "@/lib/seo";
 
 export default function Navbar() {
   const { lang, setLang, t } = useLanguage();
-  const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [navHidden, setNavHidden] = useState(false);
+  const lastScrollY = useRef(0);
+  const homeHref = localePath(lang);
 
   useEffect(() => {
-    const handler = () => setScrolled(window.scrollY > 10);
-    window.addEventListener("scroll", handler);
+    const handler = () => {
+      const y = window.scrollY;
+      const delta = y - lastScrollY.current;
+
+      if (y < 16) {
+        setNavHidden(false);
+      } else if (delta > 6 && !mobileOpen) {
+        setNavHidden(true);
+      } else if (delta < -6) {
+        setNavHidden(false);
+      }
+
+      lastScrollY.current = y;
+    };
+
+    window.addEventListener("scroll", handler, { passive: true });
     return () => window.removeEventListener("scroll", handler);
-  }, []);
+  }, [mobileOpen]);
 
   const links = nav.links[lang];
 
   return (
     <>
-      {/* Unified Premium Navbar */}
-      <header className="sticky top-0 z-50 bg-brand-cream shadow-sm shadow-brand-purple/8 transition-all duration-300">
+      {/* Spacer keeps page layout when header is fixed */}
+      <div className="h-14 md:h-16" aria-hidden />
+
+      {/* Unified Premium Navbar — hides on scroll down, returns on scroll up */}
+      <header
+        className={`fixed top-0 inset-x-0 z-50 bg-brand-cream shadow-sm shadow-brand-purple/8 transition-transform duration-300 ${
+          navHidden ? "-translate-y-full" : "translate-y-0"
+        }`}
+      >
         <div className="max-w-7xl mx-auto px-6 md:px-8">
           {/* Desktop Navbar */}
           <div className="hidden md:flex h-16 items-center justify-between gap-8">
             {/* Left: Logo */}
-            <a href="#" className="flex items-center gap-2.5 flex-shrink-0 group">
-              <div className="w-8 h-8 rounded-full overflow-hidden flex-shrink-0">
-                <img src="/logo.png" alt="Body Lab logo" className="h-full w-full object-contain" />
+            <Link href={homeHref} className="flex items-center gap-2.5 flex-shrink-0 group">
+              <div className="relative w-8 h-8 rounded-full overflow-hidden flex-shrink-0">
+                <Image
+                  src="/logo.png"
+                  alt="Body Lab aesthetic clinic Tbilisi logo"
+                  fill
+                  sizes="32px"
+                  className="object-contain"
+                  priority
+                />
               </div>
               <span className="font-display text-lg font-medium tracking-wide text-text-dark group-hover:text-brand-purple transition-colors">
                 Body Lab
               </span>
-            </a>
+            </Link>
 
             {/* Center: Navigation Links */}
-            <nav className="flex items-center gap-7 flex-1 justify-center">
+            <nav className="flex items-center gap-7 flex-1 justify-center" aria-label="Primary">
               {links.map((link) => (
-                <a
+                <Link
                   key={link.href}
-                  href={link.href}
+                  href={localePath(lang, link.href)}
                   className="text-[13px] font-medium text-text-mid hover:text-brand-purple transition-colors tracking-wide whitespace-nowrap"
                 >
                   {link.label}
-                </a>
+                </Link>
               ))}
             </nav>
 
@@ -92,34 +125,41 @@ export default function Navbar() {
               <LanguageSwitcher lang={lang} setLang={setLang} />
 
               {/* CTA Button */}
-              <a
-                href="#contact"
+              <Link
+                href={localePath(lang, "#contact")}
                 className="text-[12px] font-semibold bg-brand-purple text-white px-4 py-2 rounded-full hover:bg-brand-purple-light transition-colors tracking-wide whitespace-nowrap"
               >
                 {t(nav.cta)}
-              </a>
+              </Link>
             </div>
           </div>
 
           {/* Mobile Navbar */}
           <div className="flex md:hidden h-14 items-center justify-between">
             {/* Mobile Logo */}
-            <a href="#" className="flex items-center gap-2 group">
-              <div className="w-7 h-7 rounded-full overflow-hidden">
-                <img src="/logo.png" alt="Body Lab logo" className="h-full w-full object-contain" />
+            <Link href={homeHref} className="flex items-center gap-2 group">
+              <div className="relative w-7 h-7 rounded-full overflow-hidden">
+                <Image
+                  src="/logo.png"
+                  alt="Body Lab aesthetic clinic Tbilisi logo"
+                  fill
+                  sizes="28px"
+                  className="object-contain"
+                  priority
+                />
               </div>
               <span className="font-display text-base font-medium text-text-dark">Body Lab</span>
-            </a>
+            </Link>
 
             {/* Mobile Right: Language + CTA + Menu */}
             <div className="flex items-center gap-2">
               <LanguageSwitcher lang={lang} setLang={setLang} small />
-              <a
-                href="#contact"
+              <Link
+                href={localePath(lang, "#contact")}
                 className="text-xs font-semibold bg-brand-purple text-white px-3 py-1.5 rounded-full hover:bg-brand-purple-light transition-colors"
               >
                 {lang === "en" ? "Book" : "ჩაწერა"}
-              </a>
+              </Link>
               <button
                 onClick={() => setMobileOpen(!mobileOpen)}
                 className="text-text-dark p-1.5"
@@ -144,16 +184,16 @@ export default function Navbar() {
           >
             <div className="max-w-7xl mx-auto px-6 py-5 flex flex-col gap-4">
               {/* Navigation Links */}
-              <nav className="flex flex-col gap-3 pb-4 border-b border-brand-purple/10">
+              <nav className="flex flex-col gap-3 pb-4 border-b border-brand-purple/10" aria-label="Mobile">
                 {links.map((link) => (
-                  <a
+                  <Link
                     key={link.href}
-                    href={link.href}
+                    href={localePath(lang, link.href)}
                     onClick={() => setMobileOpen(false)}
                     className="text-sm font-medium text-text-dark hover:text-brand-purple transition-colors"
                   >
                     {link.label}
-                  </a>
+                  </Link>
                 ))}
               </nav>
 
@@ -204,8 +244,8 @@ function LanguageSwitcher({
   setLang,
   small = false,
 }: {
-  lang: string;
-  setLang: (l: any) => void;
+  lang: Language;
+  setLang: (l: Language) => void;
   small?: boolean;
 }) {
   return (

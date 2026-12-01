@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Host: https://bodylab.ge
+Sitemap: https://bodylab.ge/sitemap.xml

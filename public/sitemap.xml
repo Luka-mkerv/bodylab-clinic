@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://bodylab.ge/en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bodylab.ge/en" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://bodylab.ge/ka" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bodylab.ge/ka" />
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://bodylab.ge/ka</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bodylab.ge/en" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://bodylab.ge/ka" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bodylab.ge/ka" />
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://bodylab.ge/en/services/injectable-cosmetology</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bodylab.ge/en/services/injectable-cosmetology" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://bodylab.ge/ka/services/injectable-cosmetology" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bodylab.ge/ka/services/injectable-cosmetology</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bodylab.ge/en/services/injectable-cosmetology" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://bodylab.ge/ka/services/injectable-cosmetology" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bodylab.ge/en/services/lip-fillers</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bodylab.ge/en/services/lip-fillers" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://bodylab.ge/ka/services/lip-fillers" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bodylab.ge/ka/services/lip-fillers</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bodylab.ge/en/services/lip-fillers" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://bodylab.ge/ka/services/lip-fillers" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bodylab.ge/en/services/laser-hair-removal</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bodylab.ge/en/services/laser-hair-removal" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://bodylab.ge/ka/services/laser-hair-removal" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bodylab.ge/ka/services/laser-hair-removal</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bodylab.ge/en/services/laser-hair-removal" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://bodylab.ge/ka/services/laser-hair-removal" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bodylab.ge/en/services/body-contouring</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bodylab.ge/en/services/body-contouring" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://bodylab.ge/ka/services/body-contouring" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bodylab.ge/ka/services/body-contouring</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bodylab.ge/en/services/body-contouring" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://bodylab.ge/ka/services/body-contouring" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bodylab.ge/en/services/botox</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bodylab.ge/en/services/botox" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://bodylab.ge/ka/services/botox" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bodylab.ge/ka/services/botox</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bodylab.ge/en/services/botox" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://bodylab.ge/ka/services/botox" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bodylab.ge/en/services/body-therapy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bodylab.ge/en/services/body-therapy" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://bodylab.ge/ka/services/body-therapy" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bodylab.ge/ka/services/body-therapy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bodylab.ge/en/services/body-therapy" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://bodylab.ge/ka/services/body-therapy" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>

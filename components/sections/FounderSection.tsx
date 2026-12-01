@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useEffect, useState } from "react";
+import Image from "next/image";
 import { useLanguage } from "@/hooks/useLanguage";
 import { founder } from "@/content/siteContent";
 import BodyLineSVG from "@/components/ui/BodyLineSVG";
@@ -45,10 +46,13 @@ export default function FounderSection() {
             {/* Lavender offset frame */}
             <div className="absolute -inset-3 md:-inset-5 rounded-3xl bg-brand-purple-pale/40 -z-0" />
             <div className="relative z-10 rounded-2xl overflow-hidden aspect-[4/5]">
-              <img
+              <Image
                 src={founder.image}
-                alt={founder.name}
-                className="w-full h-full object-cover"
+                alt={t(founder.imageAlt)}
+                fill
+                loading="lazy"
+                sizes="(max-width: 768px) 100vw, 50vw"
+                className="object-cover"
               />
               {/* Bottom credential badge */}
               <div className="absolute bottom-0 inset-x-0 p-5 bg-gradient-to-t from-black/50 to-transparent">

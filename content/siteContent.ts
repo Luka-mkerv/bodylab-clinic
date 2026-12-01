@@ -71,12 +71,12 @@ export const hero = {
     ka: "ესთეტიკური კლინიკა · თბილისი",
   },
   headline: {
-    en: "Where Science\nMeets Beauty",
-    ka: "სადაც მეცნიერება\nხვდება სილამაზეს",
+    en: "Aesthetic Clinic\nin Tbilisi",
+    ka: "ესთეტიკური კლინიკა\nთბილისში",
   },
   subtext: {
-    en: "Personalized aesthetic treatments in a calm, clinical environment. Trusted by hundreds of clients across Tbilisi.",
-    ka: "ინდივიდუალური ესთეტიკური პროცედურები სიმშვიდისა და პროფესიონალიზმის გარემოში.",
+    en: "Body Lab offers botox, lip fillers, laser hair removal, facial aesthetics, and body contouring in a calm clinical setting trusted across Tbilisi.",
+    ka: "Body Lab — ესთეტიკური კლინიკა თბილისში: ბოტოქსი, ტუჩების ფილერი, ლაზერული ეპილაცია და სხეულის კონტურირება პროფესიონალურ გარემოში.",
   },
   cta: {
     primary: {
@@ -89,6 +89,10 @@ export const hero = {
     },
   },
   image: "/Hero.png",
+  imageAlt: {
+    en: "Body Lab aesthetic clinic Tbilisi — facial aesthetics and injectable treatments",
+    ka: "Body Lab ესთეტიკური კლინიკა თბილისი — სახის ესთეტიკა და ინექციური პროცედურები",
+  },
 };
 
 export const about = {
@@ -101,8 +105,8 @@ export const about = {
     ka: "დახვეწილი ესთეტიკა,\nრეალური შედეგები",
   },
   body: {
-    en: "Body Lab was founded on a single belief: that aesthetic medicine should feel as elevated as it looks. Every treatment is carefully designed around your individual goals — never generic, always intentional.",
-    ka: "Body Lab-ში სილამაზე და მეცნიერება განუყოფელია. ჩვენ არ ვცვლით ადამიანს — ჩვენ ვხვეწთ დეტალებს, რათა მივიღოთ შედეგი, რომელიც არის ბუნებრივი, ზუსტი და უნაკლო.",
+    en: "As an aesthetic clinic in Tbilisi, Body Lab focuses on injectable cosmetology, facial aesthetics, and body contouring designed around your goals — never generic, always intentional.",
+    ka: "Body Lab არის ესთეტიკური კლინიკა თბილისში, სადაც ინექციური კოსმეტოლოგია, სახის ესთეტიკა და სხეულის კონტურირება ინდივიდუალურად იგეგმება — ბუნებრივი და ზუსტი შედეგისთვის.",
   },
   stats: [
     { value: "500+", label: { en: "Happy Clients", ka: "კმაყოფილი კლიენტი" } },
@@ -117,63 +121,165 @@ export const services = {
     ka: "ჩვენი პროცედურები",
   },
   headline: {
-    en: "What We Offer",
-    ka: "რას გთავაზობთ",
+    en: "Aesthetic Treatments in Tbilisi",
+    ka: "ესთეტიკური პროცედურები თბილისში",
   },
   items: [
     {
       id: "lip-fillers",
+      slug: "injectable-cosmetology",
       title: { en: "Injectable Cosmetology", ka: "ინექციური კოსმეტოლოგია" },
       subtitle: {
-        en: "Facial contouring and rejuvenation using advanced, medical-grade techniques",
-        ka: "სახის კონტურების კორექცია და გაახალგაზრდავება უსაფრთხო, წამყვანი მეთოდებით",
+        en: "Facial contouring and rejuvenation using advanced injectable cosmetology techniques in Georgia",
+        ka: "სახის კონტურების კორექცია და გაახალგაზრდავება უსაფრთხო ინექციური კოსმეტოლოგიით",
+      },
+      seoTitle: {
+        en: "Body Lab | Injectable Cosmetology in Tbilisi",
+        ka: "Body Lab | ინექციური კოსმეტოლოგია თბილისი",
+      },
+      seoDescription: {
+        en: "Injectable cosmetology in Tbilisi at Body Lab — medical-grade facial contouring and rejuvenation tailored to your features.",
+        ka: "ინექციური კოსმეტოლოგია თბილისში Body Lab-ში — სახის კონტურირება და გაახალგაზრდავება ინდივიდუალური მიდგომით.",
+      },
+      body: {
+        en: "Our injectable cosmetology treatments in Tbilisi restore volume, refine facial contours, and support a naturally refreshed look with medical-grade products and precise technique.",
+        ka: "ინექციური კოსმეტოლოგიის პროცედურები თბილისში ეხმარება სახის კონტურების დახვეწას და ბუნებრივი სიახლის შენარჩუნებას უსაფრთხო, სამედიცინო მიდგომით.",
       },
       image: "/Injection.jpg",
+      imageAlt: {
+        en: "Injectable cosmetology treatment at Body Lab aesthetic clinic Tbilisi",
+        ka: "ინექციური კოსმეტოლოგია Body Lab ესთეტიკურ კლინიკაში თბილისი",
+      },
     },
     {
       id: "skin-treatments",
+      slug: "lip-fillers",
       title: { en: "Lip Fillers", ka: "ტუჩის ფილერები" },
       subtitle: {
-        en: "Enhancing shape and volume to highlight your unique features",
-        ka: "ფორმისა და მოცულობის კორექცია ინდივიდუალური ნაკვთების ხაზგასასმელად",
+        en: "Lip fillers in Tbilisi to enhance shape and volume while keeping your natural expression",
+        ka: "ტუჩების ფილერი თბილისი — ფორმისა და მოცულობის კორექცია ბუნებრივი შედეგით",
+      },
+      seoTitle: {
+        en: "Body Lab | Lip Fillers in Tbilisi",
+        ka: "Body Lab | ტუჩების ფილერი თბილისი",
+      },
+      seoDescription: {
+        en: "Book lip fillers in Tbilisi at Body Lab. Subtle shape and volume enhancement tailored to your unique features.",
+        ka: "ტუჩების ფილერი თბილისში Body Lab-ში — ფორმისა და მოცულობის დახვეწა თქვენი ნაკვთების შესაბამისად.",
+      },
+      body: {
+        en: "Lip fillers at our aesthetic clinic in Tbilisi are planned around balance and proportion — enhancing shape and volume without overfilling.",
+        ka: "ტუჩების ფილერი ჩვენს ესთეტიკურ კლინიკაში თბილისში იგეგმება პროპორციებისა და ბუნებრივი შედეგის გათვალისწინებით.",
       },
       image: "/Lipp.jpg",
+      imageAlt: {
+        en: "Lip fillers treatment in Tbilisi at Body Lab",
+        ka: "ტუჩების ფილერი თბილისი Body Lab კლინიკაში",
+      },
     },
     {
       id: "laser",
+      slug: "laser-hair-removal",
       title: { en: "Laser Procedures", ka: "დიოდური ეპილაცია" },
       subtitle: {
-        en: "Advanced diode technology for smooth skin with long-lasting, painless results",
-        ka: "გლუვი კანი უახლესი თაობის აპარატურით — სწრაფი და უმტკივნეულო შედეგი",
+        en: "Laser hair removal in Tbilisi with advanced diode technology for smooth, lasting results",
+        ka: "ლაზერული ეპილაცია თბილისი — გლუვი კანი უახლესი დიოდური ტექნოლოგიით",
+      },
+      seoTitle: {
+        en: "Body Lab | Laser Hair Removal in Tbilisi",
+        ka: "Body Lab | ლაზერული ეპილაცია თბილისი",
+      },
+      seoDescription: {
+        en: "Laser hair removal in Tbilisi at Body Lab. Advanced diode laser procedures for smooth skin with long-lasting results.",
+        ka: "ლაზერული ეპილაცია თბილისში Body Lab-ში — დიოდური ლაზერი გლუვი და ხანგრძლივი შედეგისთვის.",
+      },
+      body: {
+        en: "Our laser hair removal treatments in Tbilisi use modern diode technology for efficient, comfortable sessions and smoother skin over time.",
+        ka: "ლაზერული ეპილაცია თბილისში ტარდება თანამედროვე დიოდური აპარატურით — სწრაფი, კომფორტული და ეფექტური პროცედურები.",
       },
       image: "/laser.jpg",
+      imageAlt: {
+        en: "Laser hair removal Tbilisi at Body Lab aesthetic clinic",
+        ka: "ლაზერული ეპილაცია თბილისი Body Lab ესთეტიკურ კლინიკაში",
+      },
     },
     {
       id: "body-contouring",
+      slug: "body-contouring",
       title: { en: "Body Contouring", ka: "სხეულის კორექცია" },
       subtitle: {
-        en: "Anti-cellulite massage and pressotherapy for sculpting and detoxifying the body",
-        ka: "ანტიცელულიტური მასაჟები და პრესოთერაპია სხეულის სრულყოფილი ფორმებისთვის",
+        en: "Body contouring in Tbilisi with anti-cellulite massage and pressotherapy",
+        ka: "სხეულის კონტურირება თბილისში — ანტიცელულიტური მასაჟი და პრესოთერაპია",
+      },
+      seoTitle: {
+        en: "Body Lab | Body Contouring in Tbilisi",
+        ka: "Body Lab | სხეულის კონტურირება თბილისი",
+      },
+      seoDescription: {
+        en: "Body contouring in Tbilisi at Body Lab — sculpting treatments including anti-cellulite massage and pressotherapy.",
+        ka: "სხეულის კონტურირება თბილისში Body Lab-ში — ანტიცელულიტური მასაჟები და პრესოთერაპია ფორმებისთვის.",
+      },
+      body: {
+        en: "Body contouring at Body Lab in Tbilisi combines targeted massage and pressotherapy to support smoother texture and more defined body lines.",
+        ka: "სხეულის კონტურირება Body Lab-ში თბილისში ეხმარება სხეულის ფორმების დახვეწას ანტიცელულიტური მასაჟითა და პრესოთერაპიით.",
       },
       image: "/Massg.jpg",
+      imageAlt: {
+        en: "Body contouring treatment in Tbilisi at Body Lab",
+        ka: "სხეულის კონტურირება თბილისი Body Lab კლინიკაში",
+      },
     },
     {
       id: "facial-aesthetics",
+      slug: "botox",
       title: { en: "Facial Aesthetics", ka: "სახის ესთეტიკა" },
       subtitle: {
-        en: "Botox, anti-aging, and sculpting for a naturally refreshed look",
-        ka: "ბოტოქსი, ანტი-დაბერება და სახის კონტურირება ბუნებრივი სიახლის შეგრძნებისთვის",
+        en: "Botox in Tbilisi plus anti-aging and facial sculpting for a naturally refreshed look",
+        ka: "ბოტოქსი თბილისი — ანტი-დაბერება და სახის კონტურირება ბუნებრივი სიახლისთვის",
+      },
+      seoTitle: {
+        en: "Body Lab | Botox & Facial Aesthetics in Tbilisi",
+        ka: "Body Lab | ბოტოქსი და სახის ესთეტიკა თბილისი",
+      },
+      seoDescription: {
+        en: "Botox and facial aesthetics in Tbilisi at Body Lab. Soften lines and refresh your look with precise, natural-looking results.",
+        ka: "ბოტოქსი და სახის ესთეტიკა თბილისში Body Lab-ში — ნაოჭების შემსუბუქება და ბუნებრივი გაახალგაზრდავება.",
+      },
+      body: {
+        en: "Facial aesthetics at our Tbilisi clinic include botox and complementary treatments planned to soften expression lines while preserving natural movement.",
+        ka: "სახის ესთეტიკა ჩვენს კლინიკაში თბილისში მოიცავს ბოტოქსს და დამატებით პროცედურებს ნაოჭების შესამსუბუქებლად ბუნებრივი მიმიკის შენარჩუნებით.",
       },
       image: "/Faceaesth.jpg",
+      imageAlt: {
+        en: "Botox and facial aesthetics in Tbilisi at Body Lab",
+        ka: "ბოტოქსი და სახის ესთეტიკა თბილისი Body Lab-ში",
+      },
     },
     {
       id: "iv-therapy",
+      slug: "body-therapy",
       title: { en: "Body Therapy & Relax Massage", ka: "სხეულის სარელაქსაციო თერაპია" },
       subtitle: {
-        en: "A sanctuary of peace and relaxation designed to restore your body’s tone and provide a complete escape",
-        ka: "სიმშვიდისა და რელაქსაციის გარემო სხეულის ტონუსის აღსადგენად და სრულყოფილი განტვირთვისთვის",
+        en: "Relaxing body therapy in Tbilisi designed to restore tone and help you fully unwind",
+        ka: "სხეულის სარელაქსაციო თერაპია თბილისში ტონუსის აღსადგენად და განტვირთვისთვის",
+      },
+      seoTitle: {
+        en: "Body Lab | Body Therapy & Relax Massage in Tbilisi",
+        ka: "Body Lab | სხეულის სარელაქსაციო თერაპია თბილისი",
+      },
+      seoDescription: {
+        en: "Body therapy and relax massage in Tbilisi at Body Lab — restore tone and unwind in a calm clinical setting.",
+        ka: "სხეულის სარელაქსაციო თერაპია თბილისში Body Lab-ში — ტონუსის აღდგენა და სრული განტვირთვა მშვიდ გარემოში.",
+      },
+      body: {
+        en: "Our body therapy sessions in Tbilisi focus on relaxation and recovery, helping restore comfort and tone after everyday stress.",
+        ka: "სხეულის თერაპია თბილისში Body Lab-ში ორიენტირებულია რელაქსაციასა და აღდგენაზე — კომფორტისა და ტონუსის დასაბრუნებლად.",
       },
       image: "/relax.jpg",
+      imageAlt: {
+        en: "Relax massage and body therapy at Body Lab Tbilisi",
+        ka: "სარელაქსაციო მასაჟი და სხეულის თერაპია Body Lab თბილისი",
+      },
     },
   ],
 };
@@ -193,10 +299,14 @@ export const founder = {
     ka: "MD · სერტიფიცირებული ესთეტიკური მედიცინის სპეციალისტი",
   },
   bio: {
-    en: "With over 7 years of specialized training in aesthetic medicine, Dr. Tea Totosashvili founded Body Lab with a clear vision: to offer world-class treatments in an intimate, personalized setting. Every client receives her direct care and attention.",
-    ka: "7 წელზე მეტი სპეციალიზებული გამოცდილებით, ექიმმა თეა თოთოსაშვილმა დააარსა Body Lab მკაფიო ხედვით: მსოფლიო დონის პროცედურები ინტიმურ, პერსონალიზებულ გარემოში.",
+    en: "With over 7 years in aesthetic medicine, Dr. Tea Totosashvili leads Body Lab’s aesthetic clinic in Tbilisi — offering botox, lip fillers, laser hair removal, and body contouring with direct physician care.",
+    ka: "7 წელზე მეტი გამოცდილებით, ექიმი თეა თოთოსაშვილი ხელმძღვანელობს Body Lab ესთეტიკურ კლინიკას თბილისში — ბოტოქსი, ტუჩების ფილერი, ლაზერული ეპილაცია და სხეულის კონტურირება პირდაპირი ექიმის ზედამხედველობით.",
   },
   image: "/CEO.png",
+  imageAlt: {
+    en: "Dr. Tea Totosashvili, founder of Body Lab aesthetic clinic in Tbilisi",
+    ka: "ექიმი თეა თოთოსაშვილი — Body Lab ესთეტიკური კლინიკის დამფუძნებელი თბილისში",
+  },
   quote: {
     en: "My goal isn’t to change you, but to reveal the most refined version of your natural beauty.",
     ka: "ჩემი მიზანია არა თქვენი შეცვლა, არამედ თქვენი ბუნებრივი სილამაზის საუკეთესო ვერსიის წარმოჩენა.",
@@ -213,37 +323,55 @@ export const gallery = {
     ka: "Body Lab\nგამოცდილება",
   },
   socialInstagram: "https://www.instagram.com/body_lab_georgia",
-  
+
   images: [
     {
       id: 1,
       src: "/22.png",
-      alt: { en: "Clinic reception", ka: "კლინიკის მიმღები" },
+      alt: {
+        en: "Body Lab aesthetic clinic reception in Tbilisi",
+        ka: "Body Lab ესთეტიკური კლინიკის მიმღები თბილისში",
+      },
     },
     {
       id: 2,
       src: "/22.png",
-      alt: { en: "Treatment room", ka: "პროცედურათა ოთახი" },
+      alt: {
+        en: "Treatment room for facial aesthetics in Tbilisi",
+        ka: "სახის ესთეტიკის პროცედურათა ოთახი თბილისში",
+      },
     },
     {
       id: 3,
       src: "/22.png",
-      alt: { en: "Aesthetic treatment", ka: "ესთეტიკური პროცედურა" },
+      alt: {
+        en: "Aesthetic treatment at Body Lab Tbilisi",
+        ka: "ესთეტიკური პროცედურა Body Lab თბილისი",
+      },
     },
     {
       id: 4,
       src: "/22.png",
-      alt: { en: "Clinic atmosphere", ka: "კლინიკის ატმოსფერო" },
+      alt: {
+        en: "Calm clinic atmosphere at Body Lab Tbilisi",
+        ka: "მშვიდი კლინიკის ატმოსფერო Body Lab თბილისი",
+      },
     },
     {
       id: 5,
       src: "/22.png",
-      alt: { en: "Premium products", ka: "პრემიუმ პროდუქცია" },
+      alt: {
+        en: "Premium aesthetic products used in Tbilisi clinic",
+        ka: "პრემიუმ ესთეტიკური პროდუქცია თბილისის კლინიკაში",
+      },
     },
     {
       id: 6,
       src: "/22.png",
-      alt: { en: "Client consultation", ka: "კლიენტის კონსულტაცია" },
+      alt: {
+        en: "Client consultation for botox and lip fillers in Tbilisi",
+        ka: "კლიენტის კონსულტაცია ბოტოქსსა და ტუჩების ფილერზე თბილისში",
+      },
     },
   ],
 };
@@ -258,13 +386,14 @@ export const contact = {
     ka: "ჩაეწერეთ\nკონსულტაციაზე",
   },
   subtext: {
-    en: "Take the first step. We'll respond within a few hours.",
-    ka: "გადადგით პირველი ნაბიჯი. ჩვენ გიპასუხებთ რამდენიმე საათში.",
+    en: "Take the first step toward botox, lip fillers, laser hair removal, or body contouring in Tbilisi. We'll respond within a few hours.",
+    ka: "გადადგით პირველი ნაბიჯი ბოტოქსის, ტუჩების ფილერის, ლაზერული ეპილაციის ან სხეულის კონტურირებისკენ თბილისში. გიპასუხებთ რამდენიმე საათში.",
   },
   form: {
     name: { en: "Full Name", ka: "სახელი და გვარი" },
     phone: { en: "Phone Number", ka: "ტელეფონის ნომერი" },
     service: { en: "Interested In", ka: "მაინტერესებს" },
+    serviceOther: { en: "Other", ka: "სხვა" },
     message: { en: "Message (optional)", ka: "შეტყობინება (სურვილისამებრ)" },
     submit: { en: "Send Request", ka: "გაგზავნა" },
   },
@@ -272,11 +401,15 @@ export const contact = {
 
 export const footer = {
   tagline: {
-    en: "Aesthetic Medicine · Tbilisi, Georgia",
-    ka: "ესთეტიკური მედიცინა · თბილისი, საქართველო",
+    en: "Aesthetic Clinic · Tbilisi, Georgia",
+    ka: "ესთეტიკური კლინიკა · თბილისი, საქართველო",
   },
   copyright: {
     en: "© 2024 Body Lab. All rights reserved.",
     ka: "© 2024 Body Lab. ყველა უფლება დაცულია.",
   },
 };
+
+export function getServiceBySlug(slug: string) {
+  return services.items.find((item) => item.slug === slug);
+}

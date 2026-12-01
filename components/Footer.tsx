@@ -1,13 +1,15 @@
 "use client";
 
+import Image from "next/image";
+import Link from "next/link";
 import { Instagram, Facebook, Phone, MapPin } from "lucide-react";
 import { useLanguage } from "@/hooks/useLanguage";
 import { siteConfig, nav, footer } from "@/content/siteContent";
 import BodyLineSVG from "@/components/ui/BodyLineSVG";
+import { localePath } from "@/lib/seo";
 
 export default function Footer() {
-  const { t } = useLanguage();
-  const links = nav.links["en"]; // footer always shows EN slugs; labels from t()
+  const { lang, t } = useLanguage();
   const navLinks = nav.links;
 
   return (
@@ -24,14 +26,21 @@ export default function Footer() {
           {/* Brand column */}
           <div className="md:col-span-2">
             {/* Logo */}
-            <div className="flex items-center gap-3 mb-4">
-              <div className="w-9 h-9 rounded-full overflow-hidden flex-shrink-0">
-                <img src="/logo.png" alt="Body Lab logo" className="h-full w-full object-contain" />
+            <Link href={localePath(lang)} className="flex items-center gap-3 mb-4 w-fit">
+              <div className="relative w-9 h-9 rounded-full overflow-hidden flex-shrink-0">
+                <Image
+                  src="/logo.png"
+                  alt="Body Lab aesthetic clinic Tbilisi logo"
+                  fill
+                  loading="lazy"
+                  sizes="36px"
+                  className="object-contain"
+                />
               </div>
               <span className="font-display text-xl font-medium tracking-wide text-white">
                 Body Lab
               </span>
-            </div>
+            </Link>
 
             <p className="text-[13px] text-white/40 font-light mb-6 tracking-wide">
               {t(footer.tagline)}
@@ -81,14 +90,14 @@ export default function Footer() {
               {t({ en: "Navigation", ka: "ნავიგაცია" })}
             </p>
             <ul className="flex flex-col gap-3">
-              {navLinks["en"].map((link, i) => (
+              {navLinks.en.map((link, i) => (
                 <li key={link.href}>
-                  <a
-                    href={link.href}
+                  <Link
+                    href={localePath(lang, link.href)}
                     className="text-[13px] text-white/60 hover:text-white transition-colors font-light"
                   >
                     {t({ en: navLinks.en[i].label, ka: navLinks.ka[i].label })}
-                  </a>
+                  </Link>
                 </li>
               ))}
             </ul>
@@ -100,8 +109,8 @@ export default function Footer() {
               {t({ en: "Hours", ka: "სამუშაო საათები" })}
             </p>
             <div className="flex flex-col gap-2.5">
-              {siteConfig.hours["en"].map((h, i) => {
-                const kaH = siteConfig.hours["ka"][i];
+              {siteConfig.hours.en.map((h, i) => {
+                const kaH = siteConfig.hours.ka[i];
                 return (
                   <div key={h.day} className="flex flex-col gap-0.5">
                     <span className="text-[11px] text-white/40 font-light">
@@ -116,12 +125,12 @@ export default function Footer() {
             </div>
 
             {/* CTA */}
-            <a
-              href="#contact"
+            <Link
+              href={localePath(lang, "#contact")}
               className="mt-8 inline-block text-xs font-semibold bg-brand-purple text-white px-5 py-2.5 rounded-full hover:bg-brand-purple-light transition-colors tracking-wide"
             >
               {t(nav.cta)}
-            </a>
+            </Link>
           </div>
         </div>
       </div>
