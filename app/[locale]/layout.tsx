@@ -6,7 +6,7 @@ import { isValidLocale, locales } from "@/lib/seo";
 import type { Language } from "@/content/siteContent";
 
 const cormorant = Cormorant_Garamond({
-  subsets: ["latin", "cyrillic"],
+  subsets: ["latin"],
   weight: ["300", "400", "500", "600"],
   style: ["normal", "italic"],
   variable: "--font-cormorant",
